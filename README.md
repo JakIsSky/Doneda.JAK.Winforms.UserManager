@@ -1,0 +1,1 @@
+# Doneda.JAK.Winforms.UserManager
